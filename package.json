@@ -1,0 +1,16 @@
+{
+  "name": "invitacion-sofia-amitai",
+  "version": "1.0.0",
+  "description": "Invitation website for Sofia Amitai's XV años celebration",
+  "main": "index.html",
+  "scripts": {
+    "serve": "python -m http.server 8000",
+    "dev": "npx live-server"
+  },
+  "keywords": ["quinceañera", "invitation", "event"],
+  "author": "Sofia Amitai",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
